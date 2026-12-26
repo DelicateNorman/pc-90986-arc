@@ -1,0 +1,7 @@
+cyclic sign lists checked 21830
+constant weights on a long run and mismatched interface weights rejected
+folded source masks checked 25230 [(), (-1, 0), (0,), (0, 1)]
+at radius exactly h a pointwise multiplier can be -1
+rational dual check for the recurrence passed through 80 cells
+exact moving-cone flux identities 1710 positive energies 735
+reversed flux sign rejected 6561/686 != 11843/686
